@@ -8,13 +8,9 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=EF4444&center=true&vCenter=true&width=1000&lines=3rd+Year+Engineering+Student;Building+Real-World+Software+Projects;Open+to+Opportunities" />
 </p>
 
-<!-- Snake animation (generated daily by the snake workflow in .github/workflows) -->
+<!-- GitHub contribution chart for this account -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/faizahm-gif/faizahm-gif/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/faizahm-gif/faizahm-gif/output/github-snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/faizahm-gif/faizahm-gif/output/github-snake-dark.svg" />
-  </picture>
+  <img alt="GitHub contribution chart" src="https://ghchart.rshah.org/faizahm-gif" />
 </p>
 
 # 💫 About Me:
