@@ -145,6 +145,20 @@ Explore the rest of my repositories on GitHub.
 
 ---
 
+# ⚡ Currently Building:
+
+```python
+class Faiz:
+    def __init__(self):
+        self.role        = "AI/ML Enthusiast"
+        self.building    = "Agentic development: multi-agent systems with shared agent memory"
+        self.also_building = ["Personalized agent harness (orchestration layer)", "Cloud services (AWS)"]
+        self.focus       = ["RAG", "Multi-Agent Systems", "Full Stack Development", "Cloud"]
+        self.fun_fact    = "Worked as an AI Engineer Intern 🚀"
+```
+
+---
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=faizahm-gif&theme=shadow_green&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=faizahm-gif&theme=shadow_green&hide_border=false)<br/>
