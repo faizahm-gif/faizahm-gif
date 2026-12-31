@@ -1,7 +1,3 @@
-permissions:
-  contents: write
-
-
 name: GitHub Snake Game
 
 on:
