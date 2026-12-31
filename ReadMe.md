@@ -32,7 +32,7 @@ class Faiz:
         self.fun_fact    = "Worked as an AI Engineer Intern 🚀"
 
     def currently_debugging(self):
-        return "routing logic between Dev ↔ QA agents 🔁"
+        return "Multi-agent systems with shared agent memory, building a personalized agent harness, cloud services (AWS)"
 ```
 
 ---
