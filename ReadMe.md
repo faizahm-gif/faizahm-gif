@@ -28,9 +28,11 @@ class Faiz:
     def __init__(self):
         self.role        = "AI/ML Enthusiast"
         self.building    = "Agentic development: multi-agent systems with shared agent memory"
-        self.also_building = ["Personalized agent harness (orchestration layer)", "Cloud services (AWS)"]
         self.focus       = ["RAG", "Multi-Agent Systems", "Full Stack Development", "Cloud"]
         self.fun_fact    = "Worked as an AI Engineer Intern 🚀"
+
+    def currently_debugging(self):
+        return "routing logic between Dev ↔ QA agents 🔁"
 ```
 
 ---
